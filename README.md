@@ -18,42 +18,43 @@ git push                # push the new commit to the remote repo
 ## Prompt
 
 You are building an app and have to store data about user profiles. Each user profile is represented by an Object with an `id`, `username` and `password`. Below you will find two ways of grouping together these user objects, an array of objects and an object of objects:
+
 ```js
 const usersArray = [
   {
     id: 214,
-    username: 'Spongebob',
-    password: 'dandelion'
+    username: "Spongebob",
+    password: "dandelion",
   },
   {
     id: 592,
-    username: 'Squidward',
-    password: 'clarinet'
+    username: "Squidward",
+    password: "clarinet",
   },
   {
     id: 723,
-    username: 'Patrick',
-    password: 'whoareyoupeople???'
-  }
-]
+    username: "Patrick",
+    password: "whoareyoupeople???",
+  },
+];
 
-const usersObject = [
+const usersObject = {
   Spongebob: {
     id: 214,
-    username: 'Spongebob',
-    password: 'dandelion'
+    username: "Spongebob",
+    password: "dandelion",
   },
   Squidward: {
     id: 592,
-    username: 'Squidward',
-    password: 'clarinet'
+    username: "Squidward",
+    password: "clarinet",
   },
   Patrick: {
     id: 723,
-    username: 'Patrick',
-    password: 'whoareyoupeople???'
-  }
-]
+    username: "Patrick",
+    password: "whoareyoupeople???",
+  },
+};
 ```
 
 Compare and contrast these two options. Which would _you_ choose and why? What are the tradeoffs of each container? Consider how the container you choose makes it easy / difficult to find a user, to iterate through the users, etc...
@@ -61,3 +62,26 @@ Compare and contrast these two options. Which would _you_ choose and why? What a
 ### Response
 
 Add your response here...
+array of objects vs object of objects
+
+#### Arrays
+
+- when order matters
+- use for loop with arrays
+- index
+- array methods
+- arrays can be nested - matrix
+- mutable
+
+#### Objects
+
+- nested objects
+- can't loop
+- easy access to data if you know the keys
+- you can have arrays as values
+- key value pairs
+- mutable
+
+#### Explanation
+
+I would choose an object of objects because it allows for quick and direct access to the data by using **_dot notation_**. Since you are only storing data, you would already know the key name and the data you want to access. Whereas, with an array of objects, you would need to use a **_loop_** or **_method_** to access each element and then use dot notation which would take longer to write especially if you have larger data. However, with an object of objects, it would not be easy to iterate though the object if you need to do things like listing the information or sorting it since you would have to use methods like `Object.keys()` or `Object.values()`. Essentially, it's best to use an object of objects if you need to access, update, or delete the object information quickly. But if you are going to have to loop through the objects it's better to use an array of objects since that's what arrays are for.
